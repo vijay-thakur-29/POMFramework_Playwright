@@ -12,6 +12,7 @@ test.beforeEach(async ({page})=>
 {
 const lp=new LoginPage(page)
 await lp.launchURL(url)
+page.page
 })
 
 test("Valid login test", async({page})=>
