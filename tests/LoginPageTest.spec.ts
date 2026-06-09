@@ -10,7 +10,8 @@ let incorrectpwd="Test"
 
 test.beforeEach(async ({page})=>
 {
-
+const lp=new LoginPage(page)
+await lp.launchURL(url)
 })
 
 test("Valid login test", async({page})=>
