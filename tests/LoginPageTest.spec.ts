@@ -7,26 +7,27 @@ let url="https://rahulshettyacademy.com/client"
 let email="testnHNK@gmail.com"
 let password="Testing@1234"
 let incorrectpwd="Test"
+let lp:LoginPage
 
 test.beforeEach(async ({page})=>
 {
-const lp=new LoginPage(page)
+lp=new LoginPage(page)
 await lp.launchURL(url)
-page.page
+
 })
 
 test("Valid login test", async({page})=>
 {
-const lp=new LoginPage(page)
-await lp.launchURL(url)
+//const lp=new LoginPage(page)
+//await lp.launchURL(url)
 await lp.loginIntoApplication(email,password)
 await expect(lp.homePageIdentifier).toBeVisible()
 })
 
 test("Invalid login test", async({page})=>
 {
-const lp=new LoginPage(page)
-await lp.launchURL(url)
+//const lp=new LoginPage(page)
+//await lp.launchURL(url)
 await lp.loginIntoApplication(email,incorrectpwd)
 await expect(lp.errorMessage).toHaveText("Incorrect email or password.")
 })
