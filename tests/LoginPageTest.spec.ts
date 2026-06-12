@@ -16,7 +16,11 @@ await lp.launchURL(url)
 
 })
 
-test("Valid login test", async({page})=>
+//To run the below command for run the specific cases such as smoke or regression
+// npx playwright test tests/DashboardPageTest.spec.ts
+// npx playwright test -g '@smoke'
+
+test("Valid login test",{tag:['@smoke','@regression']}, async({page})=>
 {
 //const lp=new LoginPage(page)
 //await lp.launchURL(url)
@@ -24,7 +28,7 @@ await lp.loginIntoApplication(email,password)
 await expect(lp.homePageIdentifier).toBeVisible()
 })
 
-test("Invalid login test", async({page})=>
+test("Invalid login test",{tag:'@regression'}, async({page})=>
 {
 //const lp=new LoginPage(page)
 //await lp.launchURL(url)
