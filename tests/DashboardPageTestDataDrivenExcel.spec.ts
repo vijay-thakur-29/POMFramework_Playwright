@@ -45,3 +45,19 @@ await expect (dp.viewPageProductName).toHaveText(data.productName)
 //npm install xlsx
 //npm install --save-dev xlsx (To install the dependency inside the DEV dependencies under the
 //file package.json)
+
+//To install the allure report commands
+//npm install --save-dev allure-commandline
+//npm install --save-dev allure-playwright
+
+//To install the Allure report via commandline
+//npm install --save-dev allure-commandline
+
+//To generate the allure report via command
+//npx allure serve allure-results
+
+//To run the command after changing the package.json for smoketest,regressiontest,fulltest
+//npm run smokeTest
+
+//To generate the monocart report. Also To run the command after changing the package.json
+//npm i -D monocart-reporter

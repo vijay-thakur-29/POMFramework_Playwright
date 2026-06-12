@@ -3,7 +3,11 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "smokeTest": "npx playwright test -g @regression",
+    "fullTest": "npx playwright test",
+    "LPtest": "npx playwright test tests/LoginPageTest.spec.ts"
+  },
   "keywords": [],
   "author": "",
   "license": "ISC",
@@ -11,6 +15,9 @@
   "devDependencies": {
     "@playwright/test": "^1.60.0",
     "@types/node": "^25.7.0",
+    "allure-commandline": "^2.42.1",
+    "allure-playwright": "^3.10.0",
+    "monocart-reporter": "^2.11.2",
     "xlsx": "^0.18.5"
   }
 }
