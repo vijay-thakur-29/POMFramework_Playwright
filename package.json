@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "smokeTest": "npx playwright test -g @regression",
+    "smokeTest": "npx playwright test -g @smoke",
     "fullTest": "npx playwright test",
     "LPtest": "npx playwright test tests/LoginPageTest.spec.ts"
   },

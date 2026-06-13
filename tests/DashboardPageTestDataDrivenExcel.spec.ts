@@ -61,3 +61,8 @@ await expect (dp.viewPageProductName).toHaveText(data.productName)
 
 //To generate the monocart report. Also To run the command after changing the package.json
 //npm i -D monocart-reporter
+
+//Jenkins Password: test*123
+//Jenkins download URL: https://www.jenkins.io/download/
+//d9d56da32fd04facbf5afed41f433340
+//C:\Users\dell\.jenkins\secrets\initialAdminPassword
